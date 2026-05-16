@@ -1,0 +1,58 @@
+{
+  "firstName": "Kristo",
+  "lastName": "Mägi",
+  "age": 21,
+  "email": "kristo.magi@tktk.ee",
+  "phone": "+372 666 4500",
+  "location": "Tallinn, Eesti",
+  "linkedin": "linkedin.com/in/kristo-mägi",
+  "title": "Robotiinsener",
+  "summary": "Õpihimuline ja motiveeritud robootikatudeng, kes otsib praktikavõimalust inseneritehnika ja automatiseerimise valdkonnas. Olen kiire õppija, hea meeskonnatöötaja ning huvitatud kasutajasõbralike ja praktiliste lahenduste loomisest. Projektides keskendun probleemide tõhusale lahendamisele ning oma teadmiste ja oskuste pidevale arendamisele.",
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Figma",
+    "Autodesk Inventor",
+    "C++",
+    "Arduino",
+    "SolidWorks"
+  ],
+  "languages": [
+    "Eesti",
+    "Inglise",
+    "Vene"
+  ],
+  "education": [
+    {
+      "institution": "Tallinna Tehnikakõrgkool",
+      "degree": "Roboti eriala",
+      "startYear": "2023",
+      "endYear": "2026",
+      "description": "Seadmete automaatika, programmeerimine ja tootmise digitöötlus."
+    },
+    {
+      "institution": "Audentese Spordigümnaasium",
+      "degree": "Private Gümnaasium",
+      "startYear": "2020",
+      "endYear": "2023",
+      "description": "Spordisuund, kergejõustik ja jõusaal."
+    }
+  ],
+  "experience": [
+    {
+      "company": "AS SAMI Tootmine",
+      "position": "Keevitusroboti inseneer",
+      "startDate": "2025",
+      "endDate": "2025",
+      "description": "Osalesin tootmises, hoolduses ja parendustes, keskendudes robotite programmeerimisele ja tõrkeotsingule."
+    },
+    {
+      "company": "Kodune projekt",
+      "position": "Iseseisev arendaja",
+      "startDate": "2024",
+      "endDate": "2024",
+      "description": "Lõin Arduino-põhise prototüübi sensorite ja kaugjuhtimisega robootikaseadmele."
+    }
+  ]
+}

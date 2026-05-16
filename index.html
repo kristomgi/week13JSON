@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1 id="full-name">Nimi Perekonnanimi</h1>
+      <p id="title">Roboti eriala tudeng</p>
+    </div>
+
+    <nav>
+      <a href="#">Avaleht</a>
+      <a href="#">Haridus</a>
+      <a href="#">Kogemus</a>
+      <a href="#">Oskused</a>
+      <a href="#">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <div class="hero-card">
+        <div class="carousel">
+          <img id="carousel-image" src="images/cv_portree.jpg" alt="portreepilt">
+          <button id="prev-btn">&lt;</button>
+          <button id="next-btn">&gt;</button>
+        </div>
+        <div class="hero-text">
+          <h2>LÜHITUTVUSTUS</h2>
+          <p id="summary">Olen motiveeritud ja õpihimuline Roboti eriala tudeng.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <h2>KONTAKTANDMED</h2>
+      <div class="contact-grid" id="contact-list"></div>
+    </section>
+
+    <section class="section education">
+      <h2>HARIDUS</h2>
+      <div id="education-list"></div>
+    </section>
+
+    <section class="section experience">
+      <h2>TÖÖKOGEMUS</h2>
+      <div id="experience-list"></div>
+    </section>
+
+    <section class="section skills-section">
+      <h2>OSKUSED</h2>
+      <div class="skill-list" id="skills"></div>
+    </section>
+
+    <section class="section extras">
+      <h2>KEELED</h2>
+      <div class="skill-list" id="languages"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

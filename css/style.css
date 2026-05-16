@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3f5f9;
+  font-family: 'Roboto', sans-serif;
+  color: #1f1f1f;
+  padding: 20px;
+}
+
+header {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 12px 40px rgba(30, 30, 30, 0.08);
+  padding: 22px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand h1 {
+  font-size: 2.1rem;
+  letter-spacing: 0.04em;
+}
+
+.brand p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #4a4a4a;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #1f1f1f;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+}
+
+.section {
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #e2e4ea;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(80, 93, 128, 0.06);
+}
+
+.section h2 {
+  margin-bottom: 18px;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  color: #23314f;
+}
+
+.hero-card {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #dee1e7;
+  background: #ffffff;
+}
+
+.hero-text {
+  display: grid;
+  gap: 12px;
+}
+
+.hero-text h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.hero-text p {
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contact-item {
+  background: #f8f9fc;
+  border: 1px solid #dbe0ec;
+  padding: 18px 18px 18px 20px;
+  display: grid;
+  gap: 8px;
+  border-radius: 6px;
+}
+
+.contact-item .checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #6070a0;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.contact-label {
+  font-weight: 700;
+  display: block;
+  color: #394c70;
+}
+
+.contact-value {
+  color: #232b3e;
+  font-size: 0.98rem;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.info-mini,
+.skill-card {
+  background: #f5f7fb;
+  border: 1px solid #dbe0ec;
+  padding: 16px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  border-radius: 6px;
+  color: #4b5571;
+}
+
+.info-main {
+  background: #fbfcff;
+  border: 1px solid #dee2ee;
+  padding: 18px 18px;
+  display: flex;
+  align-items: flex-start;
+  min-height: 64px;
+  border-radius: 6px;
+  flex-direction: column;
+}
+
+.info-main strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #1f2640;
+}
+
+.info-main small {
+  display: block;
+  margin-top: 10px;
+  color: #5b647d;
+  line-height: 1.55;
+}
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.skill-card {
+  font-weight: 700;
+  justify-content: center;
+  color: #1f2640;
+}
+
+footer {
+  text-align: center;
+  color: #6b7280;
+  padding: 24px 0 12px;
+}
+
+@media (max-width: 860px) {
+  .hero-card,
+  .contact-grid,
+  .skill-list {
+    grid-template-columns: 1fr;
+  }
+
+  .info-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 14px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    gap: 18px;
+  }
+
+  header {
+    padding: 14px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .hero-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+  }
+
+  .contact-grid,
+  .skill-list,
+  .info-row {
+    grid-template-columns: 1fr;
+  }
+
+  .info-mini,
+  .info-main,
+  .skill-card {
+    min-height: auto;
+  }
+}
